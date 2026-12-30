@@ -60,7 +60,7 @@ export const portfolioData = {
   },
 
   resume: {
-    url: 'dist/resume/Arul_Kumar_Resume.pdf',
+    url: '/resume/Arul_Kumar_Resume.pdf',
     fileName: 'Arul_Kumar_Resume.pdf',
   },
 
@@ -159,7 +159,7 @@ export const portfolioData = {
       description:
         'ResolveIQ is an AI-powered customer support and ticket management system built with FastAPI and Google Gemini AI. It enables customers to submit and track complaints while helping support teams automatically classify tickets, detect priority levels, generate AI-based replies, manage resolutions, and deliver responses through Gmail API. It also features a company dashboard, ticket analytics, and PostgreSQL database integration.',
       technologies: ['Python', 'FastAPI', 'Google Gemini API', 'PostgreSQL', 'Gmail API', 'HTML', 'CSS', 'JavaScript', 'Jinja2', 'Session-based authentication', 'Render', 'Git', 'GitHub'],
-      screenshotUrl: 'dist/images/ResolveIQ_Portfolio_Showcase.webp',
+      screenshotUrl: '/images/ResolveIQ_Portfolio_Showcase.webp',
       screenshotAlt: 'Intermediate Project Screenshot Placeholder',
       liveUrl: 'https://resolveiq-customer.onrender.com/create-ticket',
       githubUrl: 'https://github.com/Arul2007-kumar/ResolveIQ',
@@ -172,7 +172,7 @@ export const portfolioData = {
       description:
         'An intelligent document question-answering application that allows users to upload documents and retrieve relevant answers using a Retrieval-Augmented Generation (RAG) approach. The application leverages FastAPI for backend services, Gemini Embeddings for semantic understanding, FAISS for efficient vector search, and Streamlit for an interactive user interface.',
       technologies: ['Python', 'FastAPI', 'Gemini Embeddings', 'FAISS', 'Streamlit','RAG','Render', 'Git', 'GitHub'],
-      screenshotUrl: 'dist/images/Screenshot 2026-12-19 152137.png',
+      screenshotUrl: '/images/Screenshot 2026-12-19 152137.png',
       screenshotAlt: 'Advanced Project Screenshot Placeholder',
       liveUrl: 'https://shadowfax-ai-internship-2.onrender.com/',
       githubUrl: 'https://github.com/Arul2007-kumar/ShadowFax-AI_Internship/tree/main/ADVANCED%20PROJECT',
@@ -214,7 +214,7 @@ export const portfolioData = {
         title: 'AI Engineer Internship Certificate',
         issuer: 'Issued by ShadowFox',
         completionDate: 'August 31,2026',
-        credentialUrl: 'dist/images/file_00000000bb4882119448bb41ab2b463b.png',
+        credentialUrl: '/images/file_00000000bb4882119448bb41ab2b463b.png',
         isPlaceholder: true,
         iconType: 'internship',
       },
