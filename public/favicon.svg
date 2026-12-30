@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#080B0A"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#C6A66B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="20" stroke="#527C69" stroke-opacity="0.65" stroke-width="1.2"/>
+  <polygon points="32,12 49,22 49,42 32,52 15,42 15,22" stroke="#C6A66B" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="32" cy="12" r="2.2" fill="#C6A66B"/>
+  <circle cx="49" cy="42" r="2.2" fill="#527C69"/>
+  <circle cx="15" cy="42" r="2.2" fill="#527C69"/>
+  <text x="32" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="600" letter-spacing="1" fill="#F5F2EA">AK</text>
+</svg>

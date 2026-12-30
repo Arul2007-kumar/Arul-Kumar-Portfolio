@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme{
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #080B0A;
+  --color-emerald-deep: #101713;
+  --color-gold: #C6A66B;
+  --color-gold-bright: #DFC38C;
+  --color-warm-white: #F5F2EA;
+  --color-muted: #A5AAA5;
+  --color-emerald-glow: #527C69;
+}
+
+@layer base {
+  html {
+    background-color: #080B0A;
+    color: #F5F2EA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #080B0A;
+    color: #F5F2EA;
+    overflow-x: clip;
+    line-height: 1.6;
+  }
+
+  /* Custom subtle dark luxury scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080B0A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(198, 166, 107, 0.25);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(198, 166, 107, 0.45);
+  }
+}
+
+/* Architectural Grid Pattern */
+.bg-luxury-grid {
+  background-image:
+    linear-gradient(to right, rgba(82, 124, 105, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(82, 124, 105, 0.085) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Champagne Gold Hairline Gradient */
+.gold-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(198, 166, 107, 0.22) 15%,
+    rgba(198, 166, 107, 0.65) 50%,
+    rgba(198, 166, 107, 0.22) 85%,
+    transparent 100%
+  );
+}
+
+/* Outline Numeral for Selected Works */
+.outline-numeral {
+  font-family: var(--font-serif);
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(198, 166, 107, 0.52);
+  line-height: 0.9;
+}
+
+/* Subtle Gold Text Shimmer */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #DFC38C 0%, #C6A66B 50%, #A9894F 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luxury Card Elevation */
+.luxury-panel {
+  background: linear-gradient(160deg, rgba(16, 23, 19, 0.86) 0%, rgba(8, 11, 10, 0.94) 100%);
+  border: 1px solid rgba(198, 166, 107, 0.22);
+  box-shadow:
+    inset 0 1px 0 rgba(198, 166, 107, 0.08),
+    0 20px 50px rgba(0, 0, 0, 0.45);
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.luxury-panel:hover {
+  border-color: rgba(198, 166, 107, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(198, 166, 107, 0.14),
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 0 36px rgba(82, 124, 105, 0.12);
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
