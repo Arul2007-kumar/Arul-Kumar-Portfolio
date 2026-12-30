@@ -172,7 +172,7 @@ export const portfolioData = {
       description:
         'An intelligent document question-answering application that allows users to upload documents and retrieve relevant answers using a Retrieval-Augmented Generation (RAG) approach. The application leverages FastAPI for backend services, Gemini Embeddings for semantic understanding, FAISS for efficient vector search, and Streamlit for an interactive user interface.',
       technologies: ['Python', 'FastAPI', 'Gemini Embeddings', 'FAISS', 'Streamlit','RAG','Render', 'Git', 'GitHub'],
-      screenshotUrl: '/images/Screenshot 2026-12-19 152137.png',
+      screenshotUrl: '/images/production_RAG.png',
       screenshotAlt: 'Advanced Project Screenshot Placeholder',
       liveUrl: 'https://shadowfax-ai-internship-2.onrender.com/',
       githubUrl: 'https://github.com/Arul2007-kumar/ShadowFax-AI_Internship/tree/main/ADVANCED%20PROJECT',
@@ -214,7 +214,7 @@ export const portfolioData = {
         title: 'AI Engineer Internship Certificate',
         issuer: 'Issued by ShadowFox',
         completionDate: 'August 31,2026',
-        credentialUrl: '/images/file_00000000bb4882119448bb41ab2b463b.png',
+        credentialUrl: '/images/internship_certificate.png',
         isPlaceholder: true,
         iconType: 'internship',
       },
